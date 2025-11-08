@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soft-pink: oklch(0.9626 0.0253 313.96);
+  --color-dark-pink: oklch(0.2499 0.0664 322.31);
+  --color-accent-pink: oklch(0.5874 0.2731 311.05);
+  --color-answer-text: oklch(0.7703 0.0151 329.17);
+}
